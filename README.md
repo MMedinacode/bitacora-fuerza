@@ -8,6 +8,13 @@ alarma, récords y progreso. Se abre desde un link y se instala como app (PWA).
 ## Qué tiene
 - **Semana y rutinas:** plan por día, biblioteca de 85 ejercicios (más los propios), rutinas listas y método por
   ejercicio (series normales, Bilbo, top set + back-off, drop set, última al fallo).
+- **Gym o casa:** cada rutina dice dónde se hace (editor del día → «Dónde lo haces»). En **Hoy** eliges 🏋 Gym o
+  🏠 Casa y ves primero la que toca, después las pendientes y las que siguen en la semana: se puede hacer cualquiera.
+  La meta semanal cuenta solo los días de gym. Las rutinas antiguas, que no traen lugar, se leen como de gym.
+- **Rutina lista «Semana con rodilla»:** 4 días de gym (Pierna A, Pecho y espalda, Pierna B, Hombro + brazos) y la
+  rodilla en casa (Mi y Do, el domingo con saltos). «Usar como mi semana» reemplaza la semana sin borrar las rutinas
+  de antes. Cada ejercicio puede traer una indicación (💡, campo `tip`).
+- **Series por tiempo:** el botón ▶ hace una cuenta regresiva y, al terminar, marca la serie y parte el descanso.
 - **Superseries:** en el editor de la rutina, «Superserie con el de abajo» une dos o más ejercicios (A1, A2…). Al
   entrenar se pasa de uno a otro sin descanso; el descanso va al cerrar la vuelta.
 - **Calentamiento automático** (Ajustes): en los ejercicios con barra agrega barra sola, ~50 % y ~70 % del peso de
@@ -16,7 +23,8 @@ alarma, récords y progreso. Se abre desde un link y se instala como app (PWA).
   Esas sesiones no cuentan para decidir cuándo subir de peso.
 - **Entrenando:** tipos de serie y RIR, descanso con alarma, discos por lado, notas, cambiar ejercicio y link
   «▶ Técnica» (búsqueda en YouTube del ejercicio).
-- **Progreso:** días por semana, series y **volumen semanal (kg) por músculo**, 1RM estimado, récords,
+- **Progreso:** semana a semana por ejercicio (1RM estimado, peso máximo o volumen, con % contra la semana anterior
+  y contra el inicio), tabla «Cómo vas» con todos los ejercicios, días por semana, series y **volumen semanal (kg) por músculo**, 1RM estimado, récords,
   **peso corporal con gráfico** e historial (con «Corregir»).
 - **Datos:** se guardan en el celular (`localStorage`); respaldo `.json`, **exportar a Excel** (`.csv`) y cuenta
   opcional por correo que sincroniza con Supabase (proyecto `matias-apps`, tabla `bitacora_docs` con RLS).
